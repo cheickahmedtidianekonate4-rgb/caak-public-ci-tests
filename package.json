@@ -1,0 +1,13 @@
+{
+  "name": "caak-public-ci-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone generic automated tests using fictional data.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
