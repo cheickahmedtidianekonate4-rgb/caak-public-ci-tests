@@ -1,0 +1,34 @@
+{
+  "notice": "Fictional demonstration data only. Not connected to C&A&K production systems.",
+  "products": [
+    {
+      "id": "demo-product-001",
+      "name": "Fictional product Alpha",
+      "price": 1250,
+      "stock": 8,
+      "archived": false
+    },
+    {
+      "id": "demo-product-002",
+      "name": "Fictional product Beta",
+      "price": 2400,
+      "stock": 0,
+      "archived": false
+    },
+    {
+      "id": "demo-product-003",
+      "name": "Fictional archived product",
+      "price": 900,
+      "stock": 4,
+      "archived": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "demo-order-001",
+      "productId": "demo-product-001",
+      "quantity": 2,
+      "status": "pending"
+    }
+  ]
+}
